@@ -28,7 +28,7 @@ O vídeo e a imagem também estão disponíveis em [`docs/media`](docs/media/).
 - 3 LEDs do semáforo e 5 LEDs auxiliares
 - Resistores de 220–330 Ω para cada LED e para cada segmento do display
 - Botão de pressão
-- Buzzer passivo
+- Buzzer passivo (necessário para reproduzir as notas das músicas)
 - Protoboard e jumpers
 
 ## Ligações
@@ -44,6 +44,8 @@ O vídeo e a imagem também estão disponíveis em [`docs/media`](docs/media/).
 | Segmentos A, B, C, D, E, F, G | A0, A1, A2, A3, A4, A5 e D2 |
 
 O botão usa `INPUT_PULLUP`, portanto deve fechar o circuito entre D12 e GND quando pressionado. Coloque um resistor em série com cada LED e cada segmento. Ligue o cátodo comum do display ao GND. Verifique o pinout do display antes de energizar a montagem.
+
+Use um buzzer **passivo** no pino D11: o código usa `tone()` para gerar as diferentes frequências das melodias. Um buzzer ativo não reproduz corretamente essas notas.
 
 ## Abrir, compilar e gravar
 
