@@ -13,6 +13,14 @@ Projeto de semáforo feito com Arduino Uno R3, display de 7 segmentos, botão, L
 
 As faixas atualmente codificadas são Mario, Song of Storms, Zelda's Lullaby, Epona's Song, Song of Time, Saria's Song e uma versão reduzida de Gerudo Valley. Algumas melodias são trechos curtos com motivos repetidos.
 
+## Demonstração
+
+Clique na imagem para abrir o vídeo da demonstração:
+
+[![Prévia do projeto no VS Code](docs/media/codigo-no-vscode.jpeg)](docs/media/demonstracao.mp4)
+
+O vídeo e a imagem também estão disponíveis em [`docs/media`](docs/media/).
+
 ## Componentes
 
 - Arduino Uno R3
